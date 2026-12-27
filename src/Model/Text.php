@@ -119,7 +119,8 @@ final class Text implements Model{
 						EntityMetadataProperties::VARIANT => new IntMetadataProperty(TypeConverter::getInstance()->getBlockTranslator()->internalIdToNetworkId(VanillaBlocks::AIR()->getStateId()))
 					],
 					syncedProperties: new PropertySyncData([], []),
-					links: []
+					links: [],
+					passengerBlockData: null
 				)
 			],
 			Action::EDIT => [
@@ -160,7 +161,8 @@ final class Text implements Model{
 						EntityMetadataProperties::VARIANT => new IntMetadataProperty(TypeConverter::getInstance()->getBlockTranslator()->internalIdToNetworkId(VanillaBlocks::AIR()->getStateId()))
 					],
 					syncedProperties: new PropertySyncData([], []),
-					links: []
+					links: [],
+					passengerBlockData: null
 				)
 			],
 			Action::REMOVE => [
