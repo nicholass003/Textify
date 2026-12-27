@@ -58,7 +58,7 @@ Add Textify as a virion dependency in your `poggit.yml`:
 ```yaml
 libs:
   - src: Nicholass003\Textify\Lib\Textify
-    version: ^0.0.1
+    version: ^0.0.2
 ```
 
 Build your plugin on Poggit. Poggit will automatically embed Textify into your plugin `.phar`.
@@ -69,7 +69,23 @@ This is the **recommended approach** for public plugins.
 
 ### Option 2: Using Pharynx (Local Build)
 
-1. Add Textify to your project dependencies
+1. Add Textify to your project dependencies in `composer.json`:
+
+```json
+{
+    "require": {
+        "axolotl-pm/pocketmine-mp": "^5.51.0",
+        "nicholass003/textify": "dev-main"
+    },
+    "repositories": [
+        {
+            "type": "vcs",
+            "url": "https://github.com/nicholass003/Textify"
+        }
+    ]
+}
+```
+
 2. Compile your plugin using [**Pharynx**](https://github.com/SOF3/pharynx)
 3. Use Textify namespaces directly in your plugin
 
@@ -101,8 +117,12 @@ The API documentation explains lifecycle management, model behavior, and perform
 
 ## 🔗 Compatibility
 
-* Latest **PocketMine-MP**
-* Minecraft Bedrock Edition (as supported by PMMP)
+| Textify | Server software | Minecraft Bedrock |
+|---|---|---|
+| 0.0.2 and newer | [**Axolotl-PM**](https://github.com/axolotl-pm/PocketMine-MP) 5.51.0 or newer | 1.26.60 or newer |
+| 0.0.1 | PocketMine-MP 5, Axolotl-PM up to 5.50 | up to 1.26.50 |
+
+Textify sends entity packets directly, so a Bedrock protocol update can require a new Textify version.
 
 ---
 

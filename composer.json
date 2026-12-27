@@ -4,7 +4,7 @@
     "type": "library",
     "license": "GPL-3.0-only",
     "require": {
-        "pocketmine/pocketmine-mp": "^5.0.0"
+        "axolotl-pm/pocketmine-mp": "^5.51.0"
     },
     "require-dev": {
         "sof3/pharynx": "^0.3.6"

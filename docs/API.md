@@ -1,8 +1,8 @@
 # Textify API Documentation
 
-**Version:** 0.0.1
+**Version:** 0.0.2
 **Status:** Stable
-**Target:** Plugin developers using PocketMine-MP
+**Target:** Plugin developers using Axolotl-PM 5.51.0 or newer
 
 ---
 
